@@ -3,219 +3,171 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FisherPaw: Defensores del Puente - Sitio Oficial</title>
-  <meta name="description" content="¡Protege el puente de madera de los monstruos marinos con golpes rítmicos de gato! Juego de acción arcade casual FisherPaw.">
-  <link rel="icon" type="image/png" href="../assets/app_icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <title>nyannyanbyte - Estudio Oficial de Videojuegos</title>
+  <meta name="description" content="nyannyanbyte es un estudio indie de juegos arcade protagonizados por gatos como FisherPaw y PurrTime Job.">
+  <link rel="icon" type="image/jpeg" href="../assets/company/logo_emblem.jpg">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
-  <!-- Navigation -->
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand-link">
-        <img src="../assets/app_icon.png" alt="FisherPaw Icon" class="brand-icon">
-        <span>FisherPaw: Defensores del Puente</span>
+        <img src="../assets/company/logo_emblem.jpg" alt="nyannyanbyte Logo" class="brand-icon">
+        <span>nyannyanbyte</span>
+        <span class="brand-tag">Studio</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#features">Características</a></li>
-        <li><a href="#characters">Personajes</a></li>
-        <li><a href="privacy_policy.html">Política de Privacidad</a></li>
-        <li><a href="terms.html">Términos de Servicio</a></li>
-        <li><a href="data-deletion.html">Eliminación de Datos</a></li>
-        <li>
-          <div class="lang-selector">
-            🌐
-            <select onchange="location = this.value;">
-              <option value="../index.html">한국어</option>
+        <li class="nav-dropdown">
+          <button class="nav-dropdown-btn" type="button">Juegos ▾</button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="games/fisherpaw/index.html"><img src="../assets/fisherpaw/app_icon.png" alt="FisherPaw"><div><div>FisherPaw</div><span class="nav-dropdown-sub">Acción en el Puente</span></div></a></li>
+            <li><a href="games/purrtimejob/index.html"><img src="../assets/purrtimejob/app_icon.jpg" alt="PurrTime Job"><div><div>PurrTime Job</div><span class="nav-dropdown-sub">El Turno de Poe</span></div></a></li>
+            <li><a href="#games"><img src="../assets/company/logo_sprite.png" alt="Project #3"><div><div>Project #3 (Próximamente)</div><span class="nav-dropdown-sub">Próximo Proyecto</span></div></a></li>
+          </ul>
+        </li>
+        <li><a href="#about">Estudio</a></li>
+        <li><a href="privacy_policy.html">Privacidad</a></li>
+        <li><a href="terms.html">Términos</a></li>
+        <li><a href="data-deletion.html">Eliminar Datos</a></li>
+        <li><div class="lang-selector">🌐 <select onchange="location = this.value;"><option value="../index.html">한국어</option>
               <option value="../en/index.html">English</option>
               <option value="../ja/index.html">日本語</option>
               <option value="../zh-tw/index.html">繁體中文</option>
-              <option value="../es/index.html" selected>Español</option>
-            </select>
-          </div>
-        </li>
-        <li><a href="https://play.google.com/store/apps/details?id=com.nyannyanbyte.fisherpaw" target="_blank" class="btn-nav">Google Play</a></li>
+              <option value="../es/index.html" selected>Español</option></select></div></li>
       </ul>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section">
-    <div class="hero-bg-overlay" style="background-image: url('../assets/bg_hero.png');"></div>
+  <section class="hero-section hero-studio">
     <div class="container hero-content">
       <div class="hero-text">
-        <div class="badge">🐾 DISPONIBLE EN GOOGLE PLAY</div>
-        <h1 class="hero-title">¡Golpea y defiende!<br>¡Acción de <span>Zarpazo Felino</span>!</h1>
-        <p class="hero-desc">¡Protege el puente de madera de las feroces criaturas marinas que saltan del océano! Golpea con ritmo preciso, encadena combos y activa la garra dorada gigante para aplastar a los monstruos en este juego de acción arcade 2D.</p>
+        <div class="badge">🐾 ESTUDIO INDIE · NYANNYANBYTE</div>
+        <h1 class="hero-title">Universo Arcade<br><span>Impulsado por Gatos</span></h1>
+        <p class="hero-desc"><strong>nyannyanbyte</strong> crea juegos arcade 2D llenos de ritmo y humor. ¡Únete al legendario gato pescador Poe y sus amigos!</p>
         <div class="hero-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.nyannyanbyte.fisherpaw" target="_blank" class="btn-playstore">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3.609 1.814L13.792 12 3.61 22.186a2.38 2.38 0 0 1-.61-1.61V3.424c0-.624.23-1.196.61-1.61zm11.24 11.24l2.138 2.138-12.06 6.945 9.922-9.083zm0-2.108L4.927 1.863l12.06 6.945-2.138 2.138zm1.055 1.054l3.19-1.838a1.644 1.644 0 0 0 0-2.852l-3.19-1.838-2.316 2.315 2.316 2.313z"/>
-            </svg>
-            Descargar en Google Play
-          </a>
+          <a href="#games" class="btn-primary-cta">🎮 Ver Juegos</a>
           <a href="#compliance" class="btn-ghost">Soporte y Políticas</a>
         </div>
       </div>
       <div class="hero-visual">
         <div class="hero-app-card">
-          <img src="../assets/app_icon.png" alt="FisherPaw Icon" class="main-icon">
-          <h2 class="hero-app-name">FisherPaw</h2>
-          <div class="hero-app-pkg">FisherPaw: Defensores del Puente</div>
+          <img src="../assets/company/logo_emblem.jpg" alt="nyannyanbyte Emblem" class="main-icon">
+          <h2 class="hero-app-name">nyannyanbyte</h2>
+          <div class="hero-app-pkg">Juegos Arcade Gatunos</div>
           <div class="hero-meta-tags">
-            <span class="meta-pill">Para Todos</span>
-            <span class="meta-pill">Arcade Casual</span>
-            <span class="meta-pill">Juego sin Conexión</span>
+            <span class="meta-pill">Arcade 2D</span>
+            <span class="meta-pill">5 Idiomas</span>
+            <span class="meta-pill">Privacidad Primero</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Features Section -->
-  <section id="features" class="features-section">
+  <section id="games" class="games-section">
     <div class="container">
       <div class="section-head">
-        <div class="section-subtitle">Características Principales</div>
-        <h2 class="section-title">¿Por qué te encantará FisherPaw?</h2>
+        <div class="section-subtitle">Nuestros Juegos</div>
+        <h2 class="section-title">Catálogo de nyannyanbyte</h2>
+        <p class="section-lead">Acción arcade y turnos caóticos de restaurante en un mismo universo felino.</p>
+      </div>
+      <div class="games-grid">
+        <article class="game-card">
+          <div class="game-card-banner">
+            <img src="../assets/fisherpaw/bg_hero_header.png" alt="FisherPaw" class="banner-bg">
+            <span class="game-badge-status status-live">LIVE · Google Play</span>
+            <img src="../assets/fisherpaw/app_icon.png" alt="FisherPaw Icon" class="game-card-icon">
+          </div>
+          <div class="game-card-body">
+            <div class="game-card-genre">Acción Arcade Casual</div>
+            <h3 class="game-card-title">FisherPaw</h3>
+            <p class="game-card-desc">¡Lanza por los aires a los monstruos marinos con combos de golpes felinos y Fiebre Dorada!</p>
+            <div class="game-card-actions">
+              <a href="games/fisherpaw/index.html" class="btn-card-primary">Ver Juego</a>
+              <a href="https://play.google.com/store/apps/details?id=com.nyannyanbyte.fisherpaw" target="_blank" class="btn-card-secondary">Google Play</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="game-card-banner">
+            <img src="../assets/purrtimejob/bg_dining.png" alt="PurrTime Job" class="banner-bg pixelated">
+            <span class="game-badge-status status-new">NEW · 2026</span>
+            <img src="../assets/purrtimejob/app_icon.jpg" alt="PurrTime Job Icon" class="game-card-icon">
+          </div>
+          <div class="game-card-body">
+            <div class="game-card-genre">Micro-Arcade Retro Pixel</div>
+            <h3 class="game-card-title">PurrTime Job</h3>
+            <p class="game-card-desc">¡Poe se pone el delantal! Supera más de 7 minijuegos de 5 a 8 segundos entre moscas, cocina y caja.</p>
+            <div class="game-card-actions">
+              <a href="games/purrtimejob/index.html" class="btn-card-primary">Ver Juego</a>
+              <a href="https://play.google.com/store/apps/details?id=com.nyannyanbyte.purrtimejob" target="_blank" class="btn-card-secondary">Google Play</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card coming-soon">
+          <div class="game-card-banner" style="background: linear-gradient(135deg, #1e293b 0%, #334155 100%);">
+            <span class="game-badge-status status-soon">COMING SOON</span>
+            <img src="../assets/company/logo_sprite.png" alt="Project #3" class="game-card-icon" style="background: #0f172a; padding: 8px; object-fit: contain;">
+          </div>
+          <div class="game-card-body">
+            <div class="game-card-genre">Próximo Proyecto</div>
+            <h3 class="game-card-title">Project #3 (Próximamente)</h3>
+            <p class="game-card-desc">Nuestro tercer juego del universo gatuno está en desarrollo en nyannyanbyte. ¡Muy pronto novedades!</p>
+            <div class="game-card-actions">
+              <a href="mailto:contact@nyannyanbyte.com" class="btn-card-secondary" style="flex: 1;">Contacto</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="features-section alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-subtitle">Sobre el Estudio</div>
+        <h2 class="section-title">La Filosofía de nyannyanbyte</h2>
       </div>
       <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon-box">
-            <img src="../assets/icon_glove.png" alt="Punch">
-          </div>
-          <h3>Combos y Golpes Satisfactorios</h3>
-          <p>¡Toca a la izquierda y derecha con precisión! Llena la barra de fiebre para desatar un zarpazo dorado gigante.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon-box">
-            <img src="../assets/icon_shield.png" alt="Shield">
-          </div>
-          <h3>Reparación de Puente y Potenciadores</h3>
-          <p>Refuerza los tablones de madera, equipa imanes de monedas, escudos protectores y hierba gatera para sobrevivir más tiempo.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-icon-box">
-            <img src="../assets/icon_catnip.png" alt="Catnip">
-          </div>
-          <h3>Emocionantes Batallas contra Jefes</h3>
-          <p>¡Desde tiburones eléctricos hasta el gigantesco Kraken que escupe tinta oscura! Aprende sus patrones y derrota a los jefes marinos.</p>
-        </div>
+        <div class="feature-card"><div class="feature-icon-box">⚡</div><h3>Control Inmediato</h3><p>Partidas rápidas y directas con gran sensación de impacto desde el primer toque.</p></div>
+        <div class="feature-card"><div class="feature-icon-box">🐱</div><h3>Universo Conectado</h3><p>De defender el puente en FisherPaw a salvar el restaurante en PurrTime Job.</p></div>
+        <div class="feature-card"><div class="feature-icon-box">🛡️</div><h3>Privacidad Garantizada</h3><p>Sin registros obligatorios ni recopilación de PII. Datos locales y políticas transparentes.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Characters Section -->
-  <section id="characters" class="characters-section">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-subtitle">Héroes y Jefes</div>
-        <h2 class="section-title">Conoce a los Defensores y Jefes</h2>
-      </div>
-      <div class="char-grid">
-        <div class="char-card">
-          <img src="../assets/cat_astronaut.png" alt="Astronaut Cat" class="char-avatar">
-          <div class="char-name">Gato Astronauta</div>
-          <div class="char-role">Defensor del puente con traje espacial</div>
-        </div>
-        <div class="char-card">
-          <img src="../assets/cat_cyborg.png" alt="Cyborg Cat" class="char-avatar">
-          <div class="char-name">Gato Ciborg</div>
-          <div class="char-role">Equipado con visor de alta tecnología</div>
-        </div>
-        <div class="char-card">
-          <img src="../assets/boss_shark.png" alt="Shark Boss" class="char-avatar">
-          <div class="char-name">Tiburón Relámpago</div>
-          <div class="char-role">Depredador que intenta destruir el puente</div>
-        </div>
-        <div class="char-card">
-          <img src="../assets/boss_kraken.png" alt="Kraken Boss" class="char-avatar">
-          <div class="char-name">Kraken Abisal</div>
-          <div class="char-role">Jefe gigante que ciega con nubes de tinta</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Google Play Compliance & Support Section -->
   <section id="compliance" class="compliance-section">
     <div class="container">
       <div class="compliance-box">
         <div class="compliance-content">
-          <h2>Cumplimiento de Políticas y Soporte</h2>
-          <p>FisherPaw prioriza la privacidad del usuario y la gestión transparente de datos, cumpliendo estrictamente con las políticas de Google Play y seguridad de datos.</p>
+          <h2>Cumplimiento Google Play y Soporte</h2>
+          <p><strong>nyannyanbyte</strong> protege la privacidad en todos sus títulos (<strong>FisherPaw</strong>, <strong>PurrTime Job</strong> y futuros lanzamientos).</p>
           <ul class="compliance-list">
-            <li>
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              <span><strong>Sin recopilación de datos personales (PII):</strong> Juega al instante sin necesidad de registrarte.</span>
-            </li>
-            <li>
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              <span><strong>Almacenamiento local cifrado:</strong> Tu progreso se guarda únicamente en tu dispositivo.</span>
-            </li>
-            <li>
-              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-              <span><strong>Fácil eliminación de datos:</strong> Borra tus datos al instante desinstalando la app o limpiando caché.</span>
-            </li>
+            <li><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span><strong>Sin PII innecesaria</strong>: Juega al instante sin crear cuenta</span></li>
+            <li><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span><strong>Almacenamiento Local</strong>: Tu progreso se guarda de forma segura en tu dispositivo</span></li>
+            <li><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span><strong>Borrado Sencillo</strong>: Desinstala o borra los datos cuando quieras</span></li>
           </ul>
         </div>
         <div class="compliance-actions">
-          <a href="privacy_policy.html" class="policy-card-link">
-            <span>📄 Política de Privacidad</span>
-            <span>&rarr;</span>
-          </a>
-          <a href="terms.html" class="policy-card-link">
-            <span>📜 Términos de Servicio</span>
-            <span>&rarr;</span>
-          </a>
-          <a href="data-deletion.html" class="policy-card-link">
-            <span>🗑️ Solicitud de Eliminación de Datos</span>
-            <span>&rarr;</span>
-          </a>
-          <a href="mailto:contact@nyannyanbyte.com" class="policy-card-link">
-            <span>✉️ contact@nyannyanbyte.com</span>
-            <span>&rarr;</span>
-          </a>
+          <a href="privacy_policy.html" class="policy-card-link"><span>📄 Privacidad</span><span>&rarr;</span></a>
+          <a href="terms.html" class="policy-card-link"><span>📜 Términos</span><span>&rarr;</span></a>
+          <a href="data-deletion.html" class="policy-card-link"><span>🗑️ Eliminar Datos</span><span>&rarr;</span></a>
+          <a href="mailto:contact@nyannyanbyte.com" class="policy-card-link"><span>✉️ contact@nyannyanbyte.com</span><span>&rarr;</span></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <h4>FisherPaw: Defensores del Puente</h4>
-          <p>Developer: nyannyanbyte</p>
-          <p>Contact: <a href="mailto:contact@nyannyanbyte.com">contact@nyannyanbyte.com</a></p>
-        </div>
-        <div class="footer-col">
-          <h5>Enlaces Rápidos</h5>
-          <ul>
-            <li><a href="#features">Características</a></li>
-            <li><a href="#characters">Personajes</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=com.nyannyanbyte.fisherpaw" target="_blank">Google Play Store</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>Políticas y Soporte</h5>
-          <ul>
-            <li><a href="privacy_policy.html">Política de Privacidad</a></li>
-            <li><a href="terms.html">Términos de Servicio</a></li>
-            <li><a href="data-deletion.html">Solicitud de Eliminación de Datos</a></li>
-          </ul>
-        </div>
+        <div class="footer-brand"><h4>nyannyanbyte</h4><p>Estudio Indie de Juegos Arcade</p><p>Correo: <a href="mailto:contact@nyannyanbyte.com">contact@nyannyanbyte.com</a></p></div>
+        <div class="footer-col"><h5>Juegos</h5><ul><li><a href="games/fisherpaw/index.html">FisherPaw</a></li><li><a href="games/purrtimejob/index.html">PurrTime Job</a></li></ul></div>
+        <div class="footer-col"><h5>Estudio</h5><ul><li><a href="#about">Estudio</a></li><li><a href="#compliance">Soporte y Políticas</a></li></ul></div>
+        <div class="footer-col"><h5>Políticas y Soporte</h5><ul><li><a href="privacy_policy.html">Privacidad</a></li><li><a href="terms.html">Términos</a></li><li><a href="data-deletion.html">Eliminar Datos</a></li></ul></div>
       </div>
-      <div class="footer-bottom">
-        <div>&copy; 2026 nyannyanbyte. Todos los derechos reservados.</div>
-        <div>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</div>
-      </div>
+      <div class="footer-bottom"><div>&copy; 2026 nyannyanbyte. All rights reserved.</div><div>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</div></div>
     </div>
   </footer>
-
 </body>
 </html>
